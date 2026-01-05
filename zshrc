@@ -80,3 +80,15 @@ echo -e ""
 
 #export NVM_DIR="$HOME/.nvm"
 #. "/usr/local/opt/nvm/nvm.sh"
+
+# Mise setup
+eval "$(/Users/jeremy/.local/bin/mise activate zsh)" # added by https://mise.run/zsh
+eval "$(mise activate zsh)"
+
+# Point tools at homebrew openssl instead of system openssl
+export LDFLAGS="-L$(brew --prefix openssl@3)/lib"
+export CPPFLAGS="-I$(brew --prefix openssl@3)/include"
+export PKG_CONFIG_PATH="$(brew --prefix openssl@3)/lib/pkgconfig"
+export CONFIGURE_ARGS="--with-openssl=$(brew --prefix openssl@3)"
+
+export CLAUDE_CODE_USE_VERTEX=1
