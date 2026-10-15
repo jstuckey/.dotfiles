@@ -93,3 +93,11 @@ export PKG_CONFIG_PATH="$(brew --prefix openssl@3)/lib/pkgconfig"
 export CONFIGURE_ARGS="--with-openssl=$(brew --prefix openssl@3)"
 
 export CLAUDE_CODE_USE_VERTEX=1
+
+# pnpm
+#export PNPM_HOME="/Users/jeremy/Library/pnpm"
+#case ":$PATH:" in
+#  *":$PNPM_HOME:"*) ;;
+#  *) export PATH="$PNPM_HOME:$PATH" ;;
+#esac
+# pnpm end
