@@ -36,6 +36,8 @@ alias conflicts='vim $(git diff --name-only --diff-filter=U | tr "\n" " ")'
 alias k='kubectl'
 alias stamp='date -u +%Y.%m.%d.%H.%M.%S'
 alias o='TMUX=  overmind'
+alias ahadev='$HOME/Library/pnpm/aha'
+alias aha='$HOME/Code/aha/aha-dev-cli/aha'
 
 # Functions
 
