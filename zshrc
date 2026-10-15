@@ -28,6 +28,7 @@ alias stamp='date -u +%Y.%m.%d.%H.%M.%S'
 alias o='TMUX=  overmind'
 alias ahadev='$HOME/Library/pnpm/aha'
 alias aha='$HOME/Code/aha/aha-dev-cli/aha'
+alias rcop='echo -e "$(git diff --name-only master...)\n$(git status -s|cut -c4-)"|grep "\.rb"|xargs -r bin/rubocop'
 
 # Functions
 
