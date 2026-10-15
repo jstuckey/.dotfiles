@@ -32,8 +32,8 @@
 [core]
   editor = vim
 [user]
-  name = jstuckey
-	email = jeremystuckey@gmail.com
+  name = 'Jeremy Stuckey'
+	email = jstuckey@aha.io
 [rerere]
 	enabled = true
 [pull]
