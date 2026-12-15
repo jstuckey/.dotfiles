@@ -95,3 +95,8 @@ export CLAUDE_CODE_USE_VERTEX=1
 #  *) export PATH="$PNPM_HOME:$PATH" ;;
 #esac
 # pnpm end
+
+# Clean up worktrees
+wtrm() {
+  wt list --format=json | jq -r '.items[] | .branch' | grep -v master | pick | xargs wt remove
+}
