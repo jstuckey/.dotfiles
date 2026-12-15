@@ -49,13 +49,13 @@ setopt prompt_subst
 
 prompt_basename() {
   basename=$(pwd | xargs basename)
-  echo "$basename | "
+  print -r -- "%18>...>$basename%>> | "
 }
 
 prompt_git_branch() {
   branch=$(git rev-parse --abbrev-ref HEAD 2> /dev/null)
   if [ -n "$branch" ]; then
-    echo "$branch | "
+    print -r -- "%20>...>$branch%>> | "
   fi
 }
 
@@ -100,3 +100,6 @@ export CLAUDE_CODE_USE_VERTEX=1
 wtrm() {
   wt list --format=json | jq -r '.items[] | .branch' | grep -v master | pick | xargs wt remove
 }
+
+# Prefer Homebrew Git over Apple's bundled Git.
+export PATH="/opt/homebrew/opt/git/bin:$PATH"
