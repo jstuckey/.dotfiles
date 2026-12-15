@@ -11,6 +11,7 @@ ln -s ~/.dotfiles/vim ~/.vim
 ln -s ~/.dotfiles/nvim ~/.config/nvim
 ln -s ~/.dotfiles/tmux.conf ~/.tmux.conf
 ln -s ~/.dotfiles/git-completion.bash ~/.git-completion.bash
+ln -s ~/.dotfiles/ghostty_config.txt ~/.config/ghostty/config
 
 # vim plugins
 cd vim/bundle
