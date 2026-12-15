@@ -72,3 +72,6 @@ echo -e ""
 
 #export NVM_DIR="$HOME/.nvm"
 #. "/usr/local/opt/nvm/nvm.sh"
+
+# Prefer Homebrew Git over Apple's bundled Git.
+export PATH="/opt/homebrew/opt/git/bin:$PATH"
