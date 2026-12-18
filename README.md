@@ -13,6 +13,7 @@ ln -s ~/.dotfiles/tmux.conf ~/.tmux.conf
 ln -s ~/.dotfiles/git-completion.bash ~/.git-completion.bash
 ln -s ~/.dotfiles/ghostty_config.txt ~/.config/ghostty/config.ghostty
 ln -s ~/.dotfiles/herdr_config.toml ~/.config/herdr/config.toml
+ln -s ~/.dotfiles/pi_extensions/*.ts ~/.pi/agent/extensions/
 
 # vim plugins
 cd vim/bundle
