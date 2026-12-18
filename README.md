@@ -11,11 +11,7 @@ ln -s ~/.dotfiles/vim ~/.vim
 ln -s ~/.dotfiles/nvim ~/.config/nvim
 ln -s ~/.dotfiles/tmux.conf ~/.tmux.conf
 ln -s ~/.dotfiles/git-completion.bash ~/.git-completion.bash
-
-mkdir -p ~/.config/ghostty/config
-ln -s ~/.dotfiles/ghostty_config.txt ~/.config/ghostty/config
-
-mkdir -p ~/.config/herdr
+ln -s ~/.dotfiles/ghostty_config.txt ~/.config/ghostty/config.ghostty
 ln -s ~/.dotfiles/herdr_config.toml ~/.config/herdr/config.toml
 
 # vim plugins
