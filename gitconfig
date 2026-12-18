@@ -30,7 +30,7 @@
   header    = white
   branch    = blue
 [core]
-  editor = vim
+  editor = nvim
 [user]
   name = jstuckey
 	email = jeremystuckey@gmail.com
